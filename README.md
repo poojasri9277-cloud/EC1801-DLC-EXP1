@@ -20,7 +20,7 @@ exp1_boolean_min_tb.v	Verilog testbench
 exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 
 ## Verilog Program
-~~~
+```
 //gedit fun.v
 module fun (
 input wire A, 
@@ -29,8 +29,9 @@ output wire F
 ); 
 assign F = (~A) | B ;    // F = A' + B 
 endmodule
-
+```
 ## TestBench Program
+```
 // gedit tb.v
 module tb;
     reg A, B;
@@ -41,7 +42,7 @@ module tb;
         .B(B),
         .F(F)
     );
-
+```
 ## Truth Table
  
 <img width="795" height="311" alt="image" src="https://github.com/user-attachments/assets/dd4ba5b9-016b-4ae5-a693-f309c60c4c0e" />

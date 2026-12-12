@@ -87,6 +87,8 @@ o	F
 5.	Verify that F = 1 whenever B and D are equal.
 6.	Verify that F = 0 whenever B and D are different.
 The waveform should agree with the truth table.
+<img width="666" height="437" alt="WhatsApp Image 2026-12-12 at 7 46 19 AM" src="https://github.com/user-attachments/assets/a8341b8c-da5d-4683-a27a-76262c601843" />
+
  
 ### Expected Result
 The Boolean function
